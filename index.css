@@ -1,0 +1,16 @@
+body {
+  padding: 0 40%;
+
+}
+
+.btn {
+  position: absolute;
+  height: 50px;
+  width: 100px;
+  text-align: center;
+  margin: 0;
+  position: absolute;
+  top: 50%;
+  -ms-transform: translateY(-50%);
+  transform: translateY(-50%);
+}
